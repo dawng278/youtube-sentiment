@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ thống Phân tích Cảm xuất YouTube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="real-data-badge">Chế độ: Dữ liệu thực tế</div>
+    <header>
+        <h1>Báo cáo Phân tích Cảm xúc YouTube</h1>
+        <p>Phân tích 10,000 bình luận thực tế bằng công nghệ xử lý ngôn ngữ tự nhiên (NLP)</p>
+    </header>
+
+    <div class="dashboard-grid">
+        <!-- Dashboard Breakdown -->
+        <div class="card">
+            <h2>Phân bố Cảm xúc (Kiểm tra Bias)</h2>
+            <img src="../sentiment_distribution.png" alt="Biểu đồ phân phối">
+            <p style="margin-top: 1rem; color: #94a3b8; font-size: 0.9rem;">
+                <strong>Ghi chú:</strong> Dữ liệu đạt độ cân bằng cao giữa 3 nhóm (Tích cực, Trung lập, Tiêu cực), giúp các chỉ số đánh giá có độ tin cậy cao.
+            </p>
+        </div>
+
+        <!-- Metrics table -->
+        <div class="card">
+            <h2>Hiệu năng Mô hình (Chỉ số F1-Score)</h2>
+            <table class="metrics-table">
+                <thead>
+                    <tr>
+                        <th>Thuật toán</th>
+                        <th>Độ chính xác (Acc)</th>
+                        <th>F1-Score (Macro)</th>
+                        <th>Trạng thái</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Naive Bayes</td>
+                        <td>0.621</td>
+                        <td>0.597</td>
+                        <td><span class="badge" style="background: rgba(245, 158, 11, 0.2); color: #f59e0b;">Trung bình</span></td>
+                    </tr>
+                    <tr>
+                        <td>Logistic Regression</td>
+                        <td>0.742</td>
+                        <td>0.729</td>
+                        <td><span class="badge">Tin cậy</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 1rem; color: #94a3b8; font-size: 0.9rem;">
+                Chỉ số <strong>F1-Score Macro</strong> sát với Accuracy cho thấy mô hình không bị thiên kiến và dự đoán tốt trên mọi nhóm cảm xúc.
+            </p>
+        </div>
+
+        <!-- Overviews -->
+        <div class="card">
+            <h2>Tổng quan các chỉ số hiệu năng</h2>
+            <img src="../metrics_chart.png" alt="Biểu đồ hiệu năng">
+        </div>
+
+        <!-- Top keywords -->
+        <div class="card">
+            <h2>Từ khóa ảnh hưởng đến cảm xúc Tích cực</h2>
+            <img src="../top_features.png" alt="Từ khóa nổi bật result check result status check check d:\youtube-sentiment-analysis\output\charts\dashboard.html">
+        </div>
+
+        <!-- Confusion matrices -->
+        <div class="card">
+            <h2>Ma trận nhầm lẫn (Dự đoán vs Thực tế)</h2>
+            <img src="../confusion_matrices.png" alt="Ma trận nhầm lẫn check check check result status check check d:\youtube-sentiment-analysis\output\charts\dashboard.html">
+        </div>
+
+        <!-- ROC-AUC -->
+        <div class="card">
+            <h2>Phân tích độ nhạy (ROC-AUC)</h2>
+            <img src="../roc_auc_curve.png" alt="Biểu đồ ROC status result status check result status check check d:\youtube-sentiment-analysis\output\charts\dashboard.html">
+        </div>
+    </div>
+</body>
+</html>

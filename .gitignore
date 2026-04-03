@@ -1,83 +1,24 @@
-# =============================================================================
-# .gitignore — youtube-sentiment-analysis
-# =============================================================================
-
-# ── DATASET & DỮ LIỆU (KHÔNG commit data lên Git) ────────────────────────
-data/raw/
-data/processed/
-
-# ── OUTPUTS (kết quả chạy — generate lại được) ───────────────────────────
-outputs/figures/
-outputs/reports/
-
-# ── PYTHON ───────────────────────────────────────────────────────────────
-__pycache__/
-*.py[cod]
-*.pyo
-*.pyd
-*.egg
-*.egg-info/
-dist/
-build/
-.eggs/
-
-# ── VIRTUAL ENVIRONMENT ───────────────────────────────────────────────────
+# Python
 venv/
-.venv/
-env/
-.env/
+__pycache__/
+*.pyc
+.env
 
-# ── JUPYTER NOTEBOOKS (giữ .ipynb nhưng bỏ output & checkpoint) ──────────
-.ipynb_checkpoints/
-*/.ipynb_checkpoints/
-# Uncomment dòng dưới nếu muốn bỏ luôn output cell trong notebook:
-# *.ipynb
+# Large Datasets
+*.csv
+# output/ (removed to include charts and CSS)
+!output/charts/
 
-# ── MODEL FILES (file nặng — dùng Git LFS nếu cần) ───────────────────────
-*.pkl
-*.pickle
-*.joblib
-*.h5
-*.pt
-*.pth
+# Node.js (Frontend)
+frontend/node_modules/
+frontend/dist/
+frontend/.env
 
-# ── IDE & EDITOR ──────────────────────────────────────────────────────────
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
 .vscode/
 .idea/
-*.suo
-*.user
-*.sublime-project
-*.sublime-workspace
-
-# ── HỆ ĐIỀU HÀNH ──────────────────────────────────────────────────────────
-# Windows
-Thumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-
-# Mac
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Linux
-*~
-
-# ── BIẾN MÔI TRƯỜNG & SECRET (TUYỆT ĐỐI không commit) ───────────────────
-.env
-.env.*
-*.key
-secrets.json
-credentials.json
-
-# ── LOG & TEMP ────────────────────────────────────────────────────────────
-*.log
-logs/
-tmp/
-temp/
-.cache/
-
-# ── TEST COVERAGE ─────────────────────────────────────────────────────────
-.coverage
-htmlcov/
-.pytest_cache/
+.gemini/
